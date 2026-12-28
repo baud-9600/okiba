@@ -84,7 +84,7 @@ fun SettingsScreen(
                     SettingRow(stringResource(R.string.settings_duraspeed), stringResource(R.string.settings_duraspeed_value)) { duraSpeedOpen = true }
                 }
             }
-            item(key = "dark") {
+            if (DarkMode.ownSwitch(context)) item(key = "dark") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
